@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Foto profil default">
+  <defs>
+    <clipPath id="alnuAvatarClip"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#alnuAvatarClip)">
+    <rect width="200" height="200" fill="#e6f7eb"/>
+    <circle cx="100" cy="82" r="36" fill="#4a9d6e"/>
+    <ellipse cx="100" cy="182" rx="62" ry="54" fill="#4a9d6e"/>
+  </g>
+</svg>
